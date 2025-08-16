@@ -1,0 +1,6 @@
+File in write mode -------- 
+11. Python's file handling works seamlessly across Windows ,linux , macOs , ensuring code portability. 
+ File in append mode.Scraped data or API responses are often saved in files for later analysis. "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
